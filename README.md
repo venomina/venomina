@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Ressources\banner_venomina.svg" alt="Bannière venomina" width="100%" />
+<img src="Ressources/banner_venomina.svg" alt="Bannière venomina" width="100%" />
 
 [À propos](#about) •
 [Compétences](#skills) •
@@ -11,7 +11,7 @@
 
 </div>
 
----
+<img src="Ressources/separator.svg" alt="" width="100%" />
 
 <a id="about"></a>
 ## 🌙 À propos de moi
@@ -23,7 +23,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 - 🎯 Objectif : devenir **Concepteur Développeur d'Applications** (Bac +3), puis **Expert en architecture et solutions data & IA** (Bac +5)
 - 🎮 Membre de l'association de gaming et d'événementiel **HexaGaming**
 
----
+<img src="Ressources/separator.svg" alt="" width="100%" />
 
 <a id="skills"></a>
 ## 🛠️ Compétences
@@ -48,7 +48,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white)
 ![CMS](https://img.shields.io/badge/CMS-FF4FA3?style=flat&logo=wordpress&logoColor=white)
 
----
+<img src="Ressources/separator.svg" alt="" width="100%" />
 
 <a id="projects"></a>
 ## 🚀 Projets
@@ -60,18 +60,18 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 
 > 🔧 *D'autres projets arrivent : Java, Spring Boot, Symfony, Angular… Reviens de temps en temps !*
 
----
+<img src="Ressources/separator.svg" alt="" width="100%" />
 
 <a id="path"></a>
 ## 🧭 Parcours & objectifs
 
 ```text
-🐦‍⬛ Maintenant   →  Titre pro Développeur Web et Web Mobile (bac +2)
-🐦‍⬛ Ensuite      →  Concepteur Développeur d'Applications (bac +3)
-🐦‍⬛ À terme      →  Expert en architecture et solutions data & IA (bac +5)
+🟣 Maintenant   →  Titre pro Développeur Web et Web Mobile (bac +2)
+🟣 Ensuite      →  Concepteur Développeur d'Applications (bac +3)
+🟣 À terme      →  Expert en architecture et solutions data & IA (bac +5)
 ```
 
----
+<img src="Ressources/separator.svg" alt="" width="100%" />
 
 <a id="life"></a>
 ## 🎨 Hors code
@@ -84,7 +84,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 | ✏️ **Dessin** | Pour garder la créativité active, et surtout parce que j'étais tatoueuse avant ! |
 | 📷 **Photographie** | Chasser les instants (et parfois les corbeaux) |
 
----
+<img src="Ressources\separator.svg" alt="" width="100%" />
 
 <a id="contact"></a>
 ## 📫 Me retrouver
@@ -94,6 +94,6 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karen_Istace-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karenistace/)
 [![GitHub](https://img.shields.io/badge/GitHub-venomina-6e40c9?style=flat&logo=github&logoColor=white)](https://github.com/venomina)
 
-<img src="Ressources\banner-footer.svg" alt="" width="100%" />
+<img src="Ressources/banner_footer.svg" alt="" width="100%" />
 
 </div>
