@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Ressources\banner.png" alt="Bannière venomina" width="100%" />
+<img src="Ressources\banner_venomina.svg" alt="Bannière venomina" width="100%" />
 
 [À propos](#about) •
 [Compétences](#skills) •
@@ -94,6 +94,6 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karen_Istace-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karenistace/)
 [![GitHub](https://img.shields.io/badge/GitHub-venomina-6e40c9?style=flat&logo=github&logoColor=white)](https://github.com/venomina)
 
-<img src="Ressources\banner-footer.svg" alt="" />
+<img src="banner-footer.svg" alt="" width="100%" />
 
 </div>
