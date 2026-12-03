@@ -92,7 +92,6 @@ Salut, moi c'est 🔮✨🐦‍⬛ **Hina** 🐦‍⬛🌙🕯️
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karen_Istace-121214?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/karenistace/)
-[![GitHub](https://img.shields.io/badge/GitHub-venomina-121214?style=for-the-badge&logoColor=white)](https://github.com/venomina)
 
 <br/>
 
