@@ -21,7 +21,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 - 🎓 Étudiante en **Développement Web et Web Mobile** (Titre professionnel en Bac +2, Full-Stack) à l'**ENI École Informatique de Chartres-de-Bretagne**
 - 🌱 Je construis mon portfolio projet après projet, ce profil grandit avec moi
 - 🎯 Objectif : devenir **Concepteur Développeur d'Applications** (Bac +3), puis **Expert en architecture et solutions data & IA** (Bac +5)
-- 🎮 Membre de l'association de gamind et d'événementiel **HexaGaming**
+- 🎮 Membre de l'association de gaming et d'événementiel **HexaGaming**
 
 ---
 
@@ -66,9 +66,9 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 ## 🧭 Parcours & objectifs
 
 ```text
-🟣 Maintenant   →  Titre pro Développeur Web et Web Mobile (bac +2)
-🟣 Ensuite      →  Concepteur Développeur d'Applications (bac +3)
-🟣 À terme      →  Expert en architecture et solutions data & IA (bac +5)
+🐦‍⬛ Maintenant   →  Titre pro Développeur Web et Web Mobile (bac +2)
+🐦‍⬛ Ensuite      →  Concepteur Développeur d'Applications (bac +3)
+🐦‍⬛ À terme      →  Expert en architecture et solutions data & IA (bac +5)
 ```
 
 ---
