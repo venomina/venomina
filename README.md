@@ -2,12 +2,14 @@
 
 <img src="Ressources\banner_venomina.svg" alt="Bannière venomina" width="100%" />
 
-[![À propos](https://img.shields.io/badge/🌙_À_propos-6e40c9?style=for-the-badge)](#about)
-[![Compétences](https://img.shields.io/badge/🛠️_Compétences-6e40c9?style=for-the-badge)](#skills)
-[![Projets](https://img.shields.io/badge/🚀_Projets-6e40c9?style=for-the-badge)](#projects)
-[![Parcours](https://img.shields.io/badge/🧭_Parcours-6e40c9?style=for-the-badge)](#path)
-[![Hors code](https://img.shields.io/badge/🎨_Hors_code-6e40c9?style=for-the-badge)](#life)
-[![Contact](https://img.shields.io/badge/📫_Contact-6e40c9?style=for-the-badge)](#contact)
+<br/>
+
+[![À propos](https://img.shields.io/badge/🌙_À_propos-121214?style=for-the-badge&logoColor=white)](#about)
+[![Compétences](https://img.shields.io/badge/🛠️_Compétences-121214?style=for-the-badge&logoColor=white)](#skills)
+[![Projets](https://img.shields.io/badge/🚀_Projets-121214?style=for-the-badge&logoColor=white)](#projects)
+[![Parcours](https://img.shields.io/badge/🧭_Parcours-121214?style=for-the-badge&logoColor=white)](#path)
+[![Hors code](https://img.shields.io/badge/🎨_Hors_code-121214?style=for-the-badge&logoColor=white)](#life)
+[![Contact](https://img.shields.io/badge/📫_Contact-121214?style=for-the-badge&logoColor=white)](#contact)
 
 </div>
 
