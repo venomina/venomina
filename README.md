@@ -16,7 +16,7 @@
 <a id="about"></a>
 ## 🌙 À propos de moi
 
-Salut, moi c'est **Hina** 👋🐦‍⬛
+Salut, moi c'est 🔮✨🐦‍⬛ **Hina** 🐦‍⬛🌙🕯️
 
 - 🎓 Étudiante en **Développement Web et Web Mobile** (Titre professionnel en Bac +2, Full-Stack) à l'**ENI École Informatique de Chartres-de-Bretagne**
 - 🌱 Je construis mon portfolio projet après projet, ce profil grandit avec moi
