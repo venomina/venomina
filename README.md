@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="Ressources/banner_venomina.svg" alt="Bannière venomina" width="100%" />
+<img src="Ressources\banner_venomina.svg" alt="Bannière venomina" width="100%" />
 
-[À propos](#about) •
-[Compétences](#skills) •
-[Projets](#projects) •
-[Parcours](#path) •
-[Hors code](#life) •
-[Contact](#contact)
+[![À propos](https://img.shields.io/badge/🌙_À_propos-6e40c9?style=for-the-badge)](#about)
+[![Compétences](https://img.shields.io/badge/🛠️_Compétences-6e40c9?style=for-the-badge)](#skills)
+[![Projets](https://img.shields.io/badge/🚀_Projets-6e40c9?style=for-the-badge)](#projects)
+[![Parcours](https://img.shields.io/badge/🧭_Parcours-6e40c9?style=for-the-badge)](#path)
+[![Hors code](https://img.shields.io/badge/🎨_Hors_code-6e40c9?style=for-the-badge)](#life)
+[![Contact](https://img.shields.io/badge/📫_Contact-6e40c9?style=for-the-badge)](#contact)
 
 </div>
 
@@ -21,7 +21,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 - 🎯 Objectif : devenir **Concepteur Développeur d'Applications** (Bac +3), puis **Expert en architecture et solutions data & IA** (Bac +5)
 - 🎮 Membre de l'association de gaming et d'événementiel **HexaGaming**
 
-<img src="Ressources/separator.svg" alt="" width="100%" />
+<img src="Ressources\separator.svg" alt="" width="100%" />
 
 <a id="skills"></a>
 ## 🛠️ Compétences
@@ -46,7 +46,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white)
 ![CMS](https://img.shields.io/badge/CMS-FF4FA3?style=flat&logo=wordpress&logoColor=white)
 
-<img src="Ressources/separator.svg" alt="" width="100%" />
+<img src="Ressources\separator.svg" alt="" width="100%" />
 
 <a id="projects"></a>
 ## 🚀 Projets
@@ -58,7 +58,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 
 > 🔧 *D'autres projets arrivent : Java, Spring Boot, Symfony, Angular… Reviens de temps en temps !*
 
-<img src="Ressources/separator.svg" alt="" width="100%" />
+<img src="Ressources\separator.svg" alt="" width="100%" />
 
 <a id="path"></a>
 ## 🧭 Parcours & objectifs
@@ -69,7 +69,7 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 🟣 À terme      →  Expert en architecture et solutions data & IA (bac +5)
 ```
 
-<img src="Ressources/separator.svg" alt="" width="100%" />
+<img src="Ressources\separator.svg" alt="" width="100%" />
 
 <a id="life"></a>
 ## 🎨 Hors code
@@ -89,9 +89,12 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 
 <div align="center">
 
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karen_Istace-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karenistace/)
 [![GitHub](https://img.shields.io/badge/GitHub-venomina-6e40c9?style=flat&logo=github&logoColor=white)](https://github.com/venomina)
 
-<img src="Ressources/banner_footer.svg" alt="" width="100%" />
+
+<img src="Ressources\banner_footer.svg" alt="" width="100%" />
+
 
 </div>
