@@ -92,6 +92,7 @@ Salut, moi c'est 🔮✨🐦‍⬛ **Hina** 🐦‍⬛🌙🕯️
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karen_Istace-121214?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/karenistace/)
+[![CV](https://img.shields.io/badge/Télécharger_mon_CV-121214?style=for-the-badge&logoColor=white)](Ressources\CV_Karen_ISTACE_D2WM_2026.pdf)
 
 <br/>
 
