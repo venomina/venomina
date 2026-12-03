@@ -11,8 +11,6 @@
 
 </div>
 
-<img src="Ressources/separator.svg" alt="" width="100%" />
-
 <a id="about"></a>
 ## 🌙 À propos de moi
 
