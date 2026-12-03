@@ -96,6 +96,6 @@ Salut, moi c'est **Hina** 👋🐦‍⬛
 
 <br/>
 
-<img src="Ressources/banner-footer.svg" alt="Bannière de fin" width="100%" />
+<img src="Ressources\footer.svg" alt="Merci d'avoir lu ma présentation !" width="100%" />
 
 </div>
