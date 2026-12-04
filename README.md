@@ -76,7 +76,6 @@ Salut, moi c'est 🔮✨🐦‍⬛ **Hina** 🐦‍⬛🌙🕯️
 <a id="life"></a>
 ## 🎨 Hors code
  
-| | |
 |---|---|
 | 📖 **Lecture** | Toujours un livre en cours |
 | 🏍️ **Moto** | Bike goes vroom vroom |
