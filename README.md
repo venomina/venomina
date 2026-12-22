@@ -92,7 +92,7 @@ Salut, moi c'est 🔮✨🐦‍⬛ **Hina** 🐦‍⬛🌙🕯️
 <div align="center">
  
 [![LinkedIn](Ressources/boutons/contact-linkedin.svg)](https://www.linkedin.com/in/karenistace/)
-[![Télécharger mon CV](Ressources/boutons/contact-cv.svg)](Ressources/CV_GitHub.pdf)
+[![Télécharger mon CV](Ressources/boutons/contact-cv.svg)](/Ressources/CV_Github_Karen_ISTACE.pdf)
  
 <br/>
  
